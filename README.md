@@ -1,49 +1,34 @@
-<h1 align="center">
-Hi <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px"> I’m Sam!</strong> </img> 
-<br/>
-   <a href="#"><img align="center" src="https://readme-typing-svg.herokuapp.com?font=Bitter&color=a110e3&background=01010100&center=true&vCenter=true&lines=Web+Developer;" 
-style="max-width: 100%;"></a>
-   
-![](https://komarev.com/ghpvc/?username=VLicus&abbreviated=true&style=for-the-badge&color=blueviolet)
- </h1>
+# Hi, I'm Samuel 👋
 
-<h2> Contact me 📩 </h2>
-<p align="center">
-  <a href="mailto:samu.cobas.ort@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
-  <a href="https://www.linkedin.com/in/samuel-cobas/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" 
-alt="VLicus"></a>
-  <a href="assets/curriculum_Vitae_Samuel_Cobas.pdf" target="_blank" download="Resume.pdf"><img src="https://img.shields.io/badge/-Resume-0D1117?style=for-the-badge&logo=Revolt.chat"></a>
-  <a href="https://samuel-cobas-portfolio.vercel.app/" target="_blank"><img src="https://img.shields.io/website-up-down-green-red/http/shields.io.svg"></a>
-</p>
+**Frontend Developer** based in Catalonia, Spain. I build product interfaces with React, Next.js and TypeScript.
 
-<h2>Main Technologies ⚡</h2>
-<p align="center">
-  <a href="#"><img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white"></a>
-  <a href="#"><img src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E"></a>
-  <a href="#"><img src="https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white"></a>
-  <a href="#"><img src="https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white"></a>
-  <a href="#"><img src="https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB"></a>
-  <a href="#"><img src="https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB"></a>
-  <a href="#"><img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"></a>
-  <a href="#"><img src="https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white"></a>
-  <a href="#"><img src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white"></a>
+I currently work at **Wipass** on a B2B SaaS platform that hotel groups use to communicate with their guests. I work on its visual builders (email campaigns, guest welcome pages and forms), the settings area and the shared interface components, in direct contact with the clients who use them.
 
-</p>
-<br/>
+Before that I spent eight years in London, where I studied Computer Science at London South Bank University and led bar teams in high-volume venues.
 
-<h2> Statistics 📈</h2>
+[Portfolio](https://samuel-cobas-portfolio.vercel.app) · [CV (PDF)](https://github.com/vlicus/Portfolio/releases/download/cv/cv.pdf) · [LinkedIn](https://www.linkedin.com/in/samuel-cobas/) · [Email](mailto:samu.cobas.ort@gmail.com)
 
-<div align="center"> 
-<a href="https://github.com/VLicus">
-  <img height=200 align="center" src="https://github-readme-stats.vercel.app/api?username=VLicus&show_icons=true&theme=radical" />
-</a>
-<a href="https://github.com/VLicus">
-  <img height=200 align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=VLicus&theme=radical&layout=compact&langs_count=8&card_width=320" />
-</a>
-<br/>
-    <i><b>Note:</b> Top languages is only a metric of the languages my public code consists of and doesn't reflect experience or skill level. </i>
-</div>
+## What I work with
 
-<p align="center">
-  <a href="#"><img src="https://readme-typing-svg.herokuapp.com?font=Bitter&duration=3000&color=a110e3&background=01010100&center=true&vCenter=true&lines=Thank+you!"></a>
-</p>
+| | |
+| --- | --- |
+| **Languages** | TypeScript, JavaScript, HTML, CSS, SQL |
+| **Frontend** | React, Next.js (App Router), TanStack (Query, Form, Table, Start), Tailwind CSS, Radix UI, shadcn/ui, Zod |
+| **Testing and quality** | Vitest, Testing Library, Playwright, ESLint, Conventional Commits |
+| **Backend and tools** | Node.js, Express, MySQL, MongoDB, REST APIs, Git, Figma, Postman |
+
+## Projects
+
+| Project | What it is |
+| --- | --- |
+| [Portfolio](https://github.com/vlicus/Portfolio) | My personal site, server-rendered with TanStack Start, React 19 and Tailwind CSS. Three languages, light and dark themes, and smoke tests for every route and locale. [Live site](https://samuel-cobas-portfolio.vercel.app) |
+| [Secure Rent](https://github.com/vlicus/PFB) | Full-stack rental platform with user roles, listings and reviews, built in a team with React, Node.js, Express and MySQL. |
+| [LSBU VR Tour](https://github.com/vlicus/LSBU-AR-VR-TOUR) | Browser-based 360° campus tour with A-Frame and WebXR. I led its development for a university showcase. |
+
+## How I work with AI
+
+AI assistants are part of my daily workflow, under rules I write down: the assistant proposes a change before making it, changes stay small, and I review every line. The rules and custom skills I use for my portfolio are public in [its repository](https://github.com/vlicus/Portfolio/tree/main/.claude/skills).
+
+## Languages
+
+Spanish (native) · English (full professional proficiency) · Catalan (limited working proficiency)
