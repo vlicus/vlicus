@@ -64,8 +64,8 @@ Spanish (native) · English (full professional proficiency) · Catalan (limited 
 ## Statistics 📈
 
 <div align="center">
-  <a href="https://github.com/vlicus"><img height="200" src="https://github-readme-stats.vercel.app/api?username=VLicus&show_icons=true&theme=radical" alt="GitHub stats"></a>
-  <a href="https://github.com/vlicus"><img height="200" src="https://github-readme-stats.vercel.app/api/top-langs?username=VLicus&theme=radical&layout=compact&langs_count=8&card_width=320" alt="Top languages"></a>
+  <a href="https://github.com/vlicus"><img height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=vlicus&theme=radical" alt="GitHub stats"></a>
+  <a href="https://github.com/vlicus"><img height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=vlicus&theme=radical" alt="Top languages"></a>
   <br>
   <i><b>Note:</b> top languages only measures what my public code is written in, not experience or skill level.</i>
 </div>
