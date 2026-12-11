@@ -45,7 +45,7 @@ Before that I spent eight years in London, where I studied Computer Science at L
   <img src="https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white" alt="Git">
 </p>
 
-## Projects
+## Projects 🚀
 
 | Project | What it is |
 | --- | --- |
@@ -53,11 +53,11 @@ Before that I spent eight years in London, where I studied Computer Science at L
 | [Secure Rent](https://github.com/vlicus/PFB) | Full-stack rental platform with user roles, listings and reviews, built in a team with React, Node.js, Express and MySQL. |
 | [LSBU VR Tour](https://github.com/vlicus/LSBU-AR-VR-TOUR) | Browser-based 360° campus tour with A-Frame and WebXR. I led its development for a university showcase. |
 
-## How I work with AI
+## How I work with AI 🤖
 
 AI assistants are part of my daily workflow, under rules I write down: the assistant proposes a change before making it, changes stay small, and I review every line. The rules and custom skills I use for my portfolio are public in [its repository](https://github.com/vlicus/Portfolio/tree/main/.claude/skills).
 
-## Languages
+## Languages 🌍
 
 Spanish (native) · English (full professional proficiency) · Catalan (limited working proficiency)
 
@@ -70,8 +70,6 @@ Spanish (native) · English (full professional proficiency) · Catalan (limited 
   <a href="https://github.com/vlicus"><img src="https://streak-stats.demolab.com?user=vlicus&theme=radical" alt="Contribution streak"></a>
   <br>
   <a href="https://github.com/vlicus"><img src="https://ghchart.rshah.org/a110e3/vlicus" alt="Contribution calendar" width="700"></a>
-  <br>
-  <i><b>Note:</b> top languages only measures what my public code is written in, not experience or skill level.</i>
 </div>
 
 <p align="center">
