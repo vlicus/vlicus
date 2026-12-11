@@ -68,8 +68,6 @@ Spanish (native) · English (full professional proficiency) · Catalan (limited 
   <a href="https://github.com/vlicus"><img height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=vlicus&theme=radical" alt="Top languages"></a>
   <br>
   <a href="https://github.com/vlicus"><img src="https://streak-stats.demolab.com?user=vlicus&theme=radical" alt="Contribution streak"></a>
-  <br>
-  <a href="https://github.com/vlicus"><img src="https://ghchart.rshah.org/a110e3/vlicus" alt="Contribution calendar" width="700"></a>
 </div>
 
 <p align="center">
